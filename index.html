@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LensX Studio — Camera Rental</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span>Lens<em>X</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cameras">Camera List</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#booking" class="btn btn-nav">Book Now</a>
+      <label for="nav-toggle" class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-in" style="--delay:0s">✦ Studio Grade Equipment</div>
+      <h1 class="hero-title animate-in" style="--delay:0.1s">
+        Capture Every<br/><em>Moment</em><br/>In Cinema Quality
+      </h1>
+      <p class="hero-sub animate-in" style="--delay:0.25s">
+        Sewa kamera profesional, lensa premium, dan aksesoris lengkap.<br/>
+        Harian · Mingguan · Bulanan. Tersedia untuk fotografer & videografer.
+      </p>
+      <div class="hero-actions animate-in" style="--delay:0.4s">
+        <a href="#cameras" class="btn btn-primary">Lihat Koleksi</a>
+        <a href="#booking" class="btn btn-outline">Pesan Sekarang</a>
+      </div>
+      <div class="hero-stats animate-in" style="--delay:0.55s">
+        <div class="stat"><strong>200+</strong><span>Kamera Tersedia</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5K+</strong><span>Klien Puas</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>8 Th</strong><span>Pengalaman</span></div>
+      </div>
+    </div>
+    <div class="hero-visual animate-in" style="--delay:0.2s">
+      <div class="camera-showcase">
+        <div class="cam-card cam-card--main">
+          <img src="https://placehold.co/320x240/1a1a2e/e8e0d0?text=Sony+A7+IV&font=playfair-display" alt="Sony A7 IV" />
+          <div class="cam-card-info">
+            <span class="cam-badge">Featured</span>
+            <p>Sony A7 IV</p>
+            <small>Rp 350.000 / hari</small>
+          </div>
+        </div>
+        <div class="cam-card cam-card--side">
+          <img src="https://placehold.co/200x150/16213e/e8e0d0?text=Canon+R5&font=playfair-display" alt="Canon EOS R5" />
+          <div class="cam-card-info">
+            <p>Canon EOS R5</p>
+            <small>Rp 500.000 / hari</small>
+          </div>
+        </div>
+        <div class="floating-tag tag-1">✓ Full Frame</div>
+        <div class="floating-tag tag-2">📦 Free Delivery</div>
+      </div>
+    </div>
+    <!-- Scroll hint statis -->
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Sony Alpha</span><span>✦</span>
+      <span>Canon EOS R Series</span><span>✦</span>
+      <span>Nikon Z Series</span><span>✦</span>
+      <span>Fujifilm GFX</span><span>✦</span>
+      <span>LUMIX S Series</span><span>✦</span>
+      <span>DJI Drone</span><span>✦</span>
+      <span>GoPro HERO</span><span>✦</span>
+      <span>Blackmagic Cinema</span><span>✦</span>
+      <span>Sony Alpha</span><span>✦</span>
+      <span>Canon EOS R Series</span><span>✦</span>
+      <span>Nikon Z Series</span><span>✦</span>
+      <span>Fujifilm GFX</span><span>✦</span>
+      <span>LUMIX S Series</span><span>✦</span>
+      <span>DJI Drone</span><span>✦</span>
+      <span>GoPro HERO</span><span>✦</span>
+      <span>Blackmagic Cinema</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://placehold.co/480x560/1a1a2e/e8e0d0?text=Studio+LensX&font=playfair-display" alt="Studio LensX" />
+          </div>
+          <div class="about-img-float">
+            <img src="https://placehold.co/240x200/e8e0d0/1a1a2e?text=Since+2016&font=playfair-display" alt="Since 2016" />
+            <div class="about-accent">8+ Tahun Melayani</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-label">Tentang Kami</div>
+          <h2 class="section-title">Mitra Terpercaya<br/><em>Para Kreator Visual</em></h2>
+          <p>LensX Studio berdiri sejak 2016 sebagai solusi penyewaan kamera profesional di Indonesia. Kami menyediakan peralatan berkualitas studio untuk fotografer, videografer, dan content creator — tanpa harus membeli.</p>
+          <p>Setiap kamera kami dirawat secara berkala, dikalibrasi, dan dikirim dalam kondisi sempurna. Kami percaya alat yang tepat membuka kemungkinan tanpa batas.</p>
+          <div class="about-features">
+            <div class="about-feat"><span>✓</span> Peralatan terawat & terkalibrasi</div>
+            <div class="about-feat"><span>✓</span> Pengiriman ke seluruh Indonesia</div>
+            <div class="about-feat"><span>✓</span> Dukungan teknis 24 jam</div>
+            <div class="about-feat"><span>✓</span> Asuransi peralatan tersedia</div>
+          </div>
+          <a href="#cameras" class="btn btn-primary">Jelajahi Koleksi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAMERA LIST SECTION ===== -->
+  <section class="cameras" id="cameras">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Koleksi Kami</div>
+        <h2 class="section-title">Pilihan Kamera <em>Premium</em></h2>
+        <p class="section-sub">Dari mirrorless hingga cinema camera — semua tersedia untuk disewa</p>
+      </div>
+
+      <!-- Radio inputs untuk filter CSS-only -->
+      <input type="radio" name="cam-filter" id="f-all" class="filter-radio" checked />
+      <input type="radio" name="cam-filter" id="f-mirrorless" class="filter-radio" />
+      <input type="radio" name="cam-filter" id="f-dslr" class="filter-radio" />
+      <input type="radio" name="cam-filter" id="f-cinema" class="filter-radio" />
+      <input type="radio" name="cam-filter" id="f-action" class="filter-radio" />
+
+      <div class="filter-tabs">
+        <label for="f-all" class="filter-tab">Semua</label>
+        <label for="f-mirrorless" class="filter-tab">Mirrorless</label>
+        <label for="f-dslr" class="filter-tab">DSLR</label>
+        <label for="f-cinema" class="filter-tab">Cinema</label>
+        <label for="f-action" class="filter-tab">Action</label>
+      </div>
+
+      <div class="camera-grid">
+
+        <div class="camera-card" data-category="mirrorless">
+          <div class="card-img-wrap">
+            <img src="https://placehold.co/380x260/1a1a2e/e8e0d0?text=Sony+A7+IV&font=playfair-display" alt="Sony A7 IV" />
+            <div class="card-overlay">
+              <a href="#booking" class="btn btn-sm">Pesan Ini</a>
+            </div>
+            <span class="card-badge">Popular</span>
+          </div>
+          <div class="card-body">
+            <div class="card-brand">Sony</div>
+            <h3>A7 IV Full Frame</h3>
+            <p>33MP BSI-CMOS, 4K 60fps, Real-time Eye AF. Sempurna untuk wedding & portrait.</p>
+            <div class="card-specs">
+              <span>33 MP</span><span>4K/60fps</span><span>Full Frame</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <strong>Rp 350.000</strong><small>/hari</small>
+              </div>
+              <a href="#booking" class="btn btn-outline btn-sm">Sewa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="camera-card" data-category="mirrorless">
+          <div class="card-img-wrap">
+            <img src="https://placehold.co/380x260/16213e/d4af8a?text=Canon+EOS+R5&font=playfair-display" alt="Canon EOS R5" />
+            <div class="card-overlay">
+              <a href="#booking" class="btn btn-sm">Pesan Ini</a>
+            </div>
+            <span class="card-badge card-badge--gold">Premium</span>
+          </div>
+          <div class="card-body">
+            <div class="card-brand">Canon</div>
+            <h3>EOS R5 Full Frame</h3>
+            <p>45MP, 8K RAW video, IBIS 8-stop. Pilihan utama fotografer profesional.</p>
+            <div class="card-specs">
+              <span>45 MP</span><span>8K RAW</span><span>IBIS 8-stop</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <strong>Rp 500.000</strong><small>/hari</small>
+              </div>
+              <a href="#booking" class="btn btn-outline btn-sm">Sewa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="camera-card" data-category="mirrorless">
+          <div class="card-img-wrap">
+            <img src="https://placehold.co/380x260/0f3460/e8e0d0?text=Nikon+Z8&font=playfair-display" alt="Nikon Z8" />
+            <div class="card-overlay">
+              <a href="#booking" class="btn btn-sm">Pesan Ini</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-brand">Nikon</div>
+            <h3>Z8 Full Frame</h3>
+            <p>45.7MP Stacked BSI-CMOS, 8K 60fps, 120fps bursts. Beast untuk wildlife & sports.</p>
+            <div class="card-specs">
+              <span>45.7 MP</span><span>8K/60fps</span><span>20fps Burst</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <strong>Rp 600.000</strong><small>/hari</small>
+              </div>
+              <a href="#booking" class="btn btn-outline btn-sm">Sewa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="camera-card" data-category="cinema">
+          <div class="card-img-wrap">
+            <img src="https://placehold.co/380x260/2d0a0a/e8d0b0?text=Blackmagic+6K&font=playfair-display" alt="Blackmagic 6K" />
+            <div class="card-overlay">
+              <a href="#booking" class="btn btn-sm">Pesan Ini</a>
+            </div>
+            <span class="card-badge card-badge--red">Cinema</span>
+          </div>
+          <div class="card-body">
+            <div class="card-brand">Blackmagic</div>
+            <h3>Pocket Cinema 6K G2</h3>
+            <p>6K Super 35, 13 stops dynamic range, BRAW format. Ideal untuk film & iklan.</p>
+            <div class="card-specs">
+              <span>6K</span><span>13 Stop DR</span><span>BRAW</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <strong>Rp 450.000</strong><small>/hari</small>
+              </div>
+              <a href="#booking" class="btn btn-outline btn-sm">Sewa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="camera-card" data-category="dslr">
+          <div class="card-img-wrap">
+            <img src="https://placehold.co/380x260/1a1a2e/b0c4de?text=Canon+5D+Mark+IV&font=playfair-display" alt="Canon 5D Mark IV" />
+            <div class="card-overlay">
+              <a href="#booking" class="btn btn-sm">Pesan Ini</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-brand">Canon</div>
+            <h3>5D Mark IV DSLR</h3>
+            <p>30.4MP Full Frame, Dual Pixel AF, 4K Crop. Klasik profesional yang terpercaya.</p>
+            <div class="card-specs">
+              <span>30.4 MP</span><span>4K Crop</span><span>Dual PDAF</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <strong>Rp 280.000</strong><small>/hari</small>
+              </div>
+              <a href="#booking" class="btn btn-outline btn-sm">Sewa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="camera-card" data-category="action">
+          <div class="card-img-wrap">
+            <img src="https://placehold.co/380x260/0a2a1a/90e8b0?text=GoPro+HERO+12&font=playfair-display" alt="GoPro HERO 12" />
+            <div class="card-overlay">
+              <a href="#booking" class="btn btn-sm">Pesan Ini</a>
+            </div>
+            <span class="card-badge card-badge--green">Action</span>
+          </div>
+          <div class="card-body">
+            <div class="card-brand">GoPro</div>
+            <h3>HERO 12 Black</h3>
+            <p>5.3K60, HyperSmooth 6.0, waterproof 10m. Cocok untuk olahraga & petualangan.</p>
+            <div class="card-specs">
+              <span>5.3K/60fps</span><span>IP68</span><span>HyperSmooth</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <strong>Rp 150.000</strong><small>/hari</small>
+              </div>
+              <a href="#booking" class="btn btn-outline btn-sm">Sewa</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING TABLE ===== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Harga Sewa</div>
+        <h2 class="section-title">Transparan & <em>Terjangkau</em></h2>
+        <p class="section-sub">Semua harga sudah termasuk tas kamera dan baterai cadangan</p>
+      </div>
+
+      <div class="pricing-cards">
+        <div class="price-card">
+          <div class="price-card-header">
+            <div class="price-tier">Starter</div>
+            <div class="price-amount"><strong>Rp 100K</strong><span>–</span><strong>250K</strong><small>/hari</small></div>
+          </div>
+          <ul class="price-features">
+            <li>✓ Entry-level Mirrorless</li>
+            <li>✓ DSLR APS-C</li>
+            <li>✓ Action Camera</li>
+            <li>✓ Lensa Kit 18–55mm</li>
+            <li>✓ 2 Baterai + Charger</li>
+            <li>✗ Lensa Prime/Tele</li>
+          </ul>
+          <a href="#booking" class="btn btn-outline" style="width:100%;text-align:center">Pesan</a>
+        </div>
+
+        <div class="price-card price-card--featured">
+          <div class="price-popular">Paling Populer</div>
+          <div class="price-card-header">
+            <div class="price-tier">Professional</div>
+            <div class="price-amount"><strong>Rp 300K</strong><span>–</span><strong>600K</strong><small>/hari</small></div>
+          </div>
+          <ul class="price-features">
+            <li>✓ Full Frame Mirrorless</li>
+            <li>✓ Cinema Camera</li>
+            <li>✓ Lensa Pilihan Bebas</li>
+            <li>✓ 3 Baterai + Charger</li>
+            <li>✓ Memory Card 256GB</li>
+            <li>✓ Tripod Standar</li>
+          </ul>
+          <a href="#booking" class="btn btn-primary" style="width:100%;text-align:center">Pesan</a>
+        </div>
+
+        <div class="price-card">
+          <div class="price-card-header">
+            <div class="price-tier">Paket Lengkap</div>
+            <div class="price-amount"><strong>Rp 800K</strong><span>–</span><strong>2JT</strong><small>/hari</small></div>
+          </div>
+          <ul class="price-features">
+            <li>✓ Cinema / Medium Format</li>
+            <li>✓ Full Set Lensa (5–10 pcs)</li>
+            <li>✓ Drone DJI</li>
+            <li>✓ Monitor Field + Audio</li>
+            <li>✓ Lighting Portabel</li>
+            <li>✓ Operator Opsional</li>
+          </ul>
+          <a href="#booking" class="btn btn-outline" style="width:100%;text-align:center">Pesan</a>
+        </div>
+      </div>
+
+      <div class="price-table-wrap">
+        <h3 class="table-title">Tabel Lengkap Harga Sewa Kamera</h3>
+        <div class="table-scroll">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Nama Kamera</th>
+                <th>Tipe</th>
+                <th>Resolusi</th>
+                <th>Video</th>
+                <th>Harga/Hari</th>
+                <th>Harga/Minggu</th>
+                <th>Harga/Bulan</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Sony A7 IV</strong></td>
+                <td>Mirrorless FF</td>
+                <td>33 MP</td>
+                <td>4K/60fps</td>
+                <td>Rp 350.000</td>
+                <td>Rp 2.100.000</td>
+                <td>Rp 7.500.000</td>
+                <td><span class="status available">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td><strong>Canon EOS R5</strong></td>
+                <td>Mirrorless FF</td>
+                <td>45 MP</td>
+                <td>8K RAW</td>
+                <td>Rp 500.000</td>
+                <td>Rp 3.000.000</td>
+                <td>Rp 10.500.000</td>
+                <td><span class="status available">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td><strong>Nikon Z8</strong></td>
+                <td>Mirrorless FF</td>
+                <td>45.7 MP</td>
+                <td>8K/60fps</td>
+                <td>Rp 600.000</td>
+                <td>Rp 3.600.000</td>
+                <td>Rp 12.500.000</td>
+                <td><span class="status booked">Disewa</span></td>
+              </tr>
+              <tr>
+                <td><strong>Fujifilm X-T5</strong></td>
+                <td>Mirrorless APS-C</td>
+                <td>40 MP</td>
+                <td>6.2K/30fps</td>
+                <td>Rp 300.000</td>
+                <td>Rp 1.800.000</td>
+                <td>Rp 6.000.000</td>
+                <td><span class="status available">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td><strong>Canon 5D Mark IV</strong></td>
+                <td>DSLR FF</td>
+                <td>30.4 MP</td>
+                <td>4K Crop</td>
+                <td>Rp 280.000</td>
+                <td>Rp 1.680.000</td>
+                <td>Rp 5.800.000</td>
+                <td><span class="status available">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td><strong>Blackmagic 6K G2</strong></td>
+                <td>Cinema</td>
+                <td>6K</td>
+                <td>6K BRAW</td>
+                <td>Rp 450.000</td>
+                <td>Rp 2.700.000</td>
+                <td>Rp 9.000.000</td>
+                <td><span class="status available">Tersedia</span></td>
+              </tr>
+              <tr>
+                <td><strong>DJI Mavic 3 Pro</strong></td>
+                <td>Drone</td>
+                <td>20 MP</td>
+                <td>5.1K/50fps</td>
+                <td>Rp 400.000</td>
+                <td>Rp 2.400.000</td>
+                <td>Rp 8.000.000</td>
+                <td><span class="status booked">Disewa</span></td>
+              </tr>
+              <tr>
+                <td><strong>GoPro HERO 12</strong></td>
+                <td>Action Camera</td>
+                <td>27 MP</td>
+                <td>5.3K/60fps</td>
+                <td>Rp 150.000</td>
+                <td>Rp 900.000</td>
+                <td>Rp 3.000.000</td>
+                <td><span class="status available">Tersedia</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">* Harga belum termasuk lensa, lighting, dan tripod. Diskon 10% untuk sewa ≥ 7 hari.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FORM ===== -->
+  <!-- Form submit sekarang statis (tidak ada popup JS). Diarahkan ke halaman konfirmasi atau bisa pakai mailto/netlify forms. -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="booking-grid">
+        <div class="booking-info">
+          <div class="section-label">Pemesanan</div>
+          <h2 class="section-title">Pesan Kamera<br/><em>Sekarang</em></h2>
+          <p>Isi formulir pemesanan dan tim kami akan mengkonfirmasi dalam 2 jam kerja.</p>
+          <div class="booking-steps">
+            <div class="step">
+              <div class="step-num">01</div>
+              <div class="step-text">
+                <strong>Isi Formulir</strong>
+                <p>Lengkapi data pemesanan Anda</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">02</div>
+              <div class="step-text">
+                <strong>Konfirmasi & Bayar</strong>
+                <p>Transfer DP 50% via transfer bank</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">03</div>
+              <div class="step-text">
+                <strong>Terima Kamera</strong>
+                <p>Pickup atau dikirim ke lokasi Anda</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap">
+          <!-- action="" bisa diganti URL backend/Netlify/Formspree jika diperlukan -->
+          <form class="booking-form" id="bookingForm" method="POST" action="#">
+            <h3>Form Pemesanan</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" name="nama" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="john@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telepon">No. Telepon / WhatsApp *</label>
+                <input type="tel" id="telepon" name="telepon" placeholder="+62 812 3456 7890" required />
+              </div>
+              <div class="form-group">
+                <label for="kamera">Pilih Kamera *</label>
+                <select id="kamera" name="kamera" required>
+                  <option value="" disabled selected>-- Pilih Kamera --</option>
+                  <option value="sony-a7iv">Sony A7 IV — Rp 350.000/hari</option>
+                  <option value="canon-r5">Canon EOS R5 — Rp 500.000/hari</option>
+                  <option value="nikon-z8">Nikon Z8 — Rp 600.000/hari</option>
+                  <option value="fuji-xt5">Fujifilm X-T5 — Rp 300.000/hari</option>
+                  <option value="canon-5d">Canon 5D Mark IV — Rp 280.000/hari</option>
+                  <option value="bmpcc-6k">Blackmagic 6K G2 — Rp 450.000/hari</option>
+                  <option value="dji-mavic3">DJI Mavic 3 Pro — Rp 400.000/hari</option>
+                  <option value="gopro12">GoPro HERO 12 — Rp 150.000/hari</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tanggal-mulai">Tanggal Mulai Sewa *</label>
+                <input type="date" id="tanggal-mulai" name="tanggal-mulai" required />
+              </div>
+              <div class="form-group">
+                <label for="tanggal-selesai">Tanggal Selesai Sewa *</label>
+                <input type="date" id="tanggal-selesai" name="tanggal-selesai" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Aksesoris Tambahan</label>
+              <div class="checkbox-group">
+                <label class="checkbox-item">
+                  <input type="checkbox" name="aksesori" value="tripod" /> Tripod Profesional (+Rp 50.000/hari)
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="aksesori" value="lensa-prime" /> Lensa Prime 50mm (+Rp 100.000/hari)
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="aksesori" value="sd-card" /> Memory Card 256GB (+Rp 30.000/hari)
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="aksesori" value="lighting" /> Lighting Kit (+Rp 200.000/hari)
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="pengiriman">Metode Pengambilan *</label>
+              <select id="pengiriman" name="pengiriman" required>
+                <option value="" disabled selected>-- Pilih Metode --</option>
+                <option value="pickup">Ambil di Toko (Gratis)</option>
+                <option value="delivery-sameday">Pengiriman Same-Day Semarang (+Rp 30.000)</option>
+                <option value="delivery-inter">Pengiriman Antar Kota (via JNE/TIKI)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="catatan">Catatan Tambahan</label>
+              <textarea id="catatan" name="catatan" rows="3" placeholder="Misal: kebutuhan khusus, pertanyaan, dst..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Kirim Pemesanan</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Testimoni</div>
+        <h2 class="section-title">Apa Kata <em>Pelanggan Kami</em></h2>
+      </div>
+      <div class="testi-grid">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Penyewaan kamera terbaik yang pernah saya coba. Kondisi Sony A7 IV sempurna, pengiriman cepat dan tepat waktu. Akan sewa lagi pastinya!"</p>
+          <div class="testi-author">
+            <img src="https://placehold.co/56x56/e8d5c4/1a1a2e?text=AR" alt="Andi R" />
+            <div>
+              <strong>Andi Rachman</strong>
+              <span>Wedding Photographer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card testi-card--featured">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Sewa Blackmagic 6K G2 untuk project film pendek kami. Kameranya mulus, tim LensX sangat membantu dan responsif. 10/10 rekomen buat para filmmaker!"</p>
+          <div class="testi-author">
+            <img src="https://placehold.co/56x56/c4d5e8/1a1a2e?text=DW" alt="Diana W" />
+            <div>
+              <strong>Diana Wijaya</strong>
+              <span>Film Director</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Harga kompetitif, proses booking mudah, dan kamera selalu dalam kondisi prima. LensX sudah jadi langganan tetap saya untuk setiap project."</p>
+          <div class="testi-author">
+            <img src="https://placehold.co/56x56/d5e8c4/1a1a2e?text=BS" alt="Bima S" />
+            <div>
+              <strong>Bima Santoso</strong>
+              <span>Content Creator</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★☆</div>
+          <p>"Puas dengan Canon R5 yang saya sewa. Satu-satunya masukan adalah semoga ada lebih banyak pilihan lensa tele. Selain itu semua oke!"</p>
+          <div class="testi-author">
+            <img src="https://placehold.co/56x56/e8c4d5/1a1a2e?text=RN" alt="Rina N" />
+            <div>
+              <strong>Rina Nurdiani</strong>
+              <span>Nature Photographer</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT + MAP ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-label">Kontak</div>
+          <h2 class="section-title">Hubungi <em>Kami</em></h2>
+          <p>Ada pertanyaan? Tim kami siap membantu Anda menemukan kamera yang tepat.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Alamat</strong>
+                <p>Jl. Pemuda No. 45, Sleman, Daerah Istimewa Yogyakarta 50132</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Telepon / WhatsApp</strong>
+                <p>+62 896-3088-5663</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <p>hello@thisislensx@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <strong>Jam Operasional</strong>
+                <p>Senin – Sabtu: 08:00 – 20:00<br/>Minggu: 09:00 – 17:00</p>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">YouTube</a>
+            <a href="#" class="social-link">TikTok</a>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <div class="map-label">Lokasi Kami</div>
+            <iframe
+              src="https://maps.google.com/maps?q=Daerah+Istimewa+Yogyakarta&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="400"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Lokasi LensX Studio"
+            ></iframe>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo nav-logo--footer">
+              <span class="logo-icon">⬡</span>
+              <span>Lens<em>X</em></span>
+            </a>
+            <p>Mitra terpercaya para kreator visual Indonesia sejak 2016. Sewa kamera profesional, kapan saja, di mana saja.</p>
+          </div>
+          <div class="footer-links-col">
+            <strong>Navigasi</strong>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#cameras">Camera List</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <strong>Layanan</strong>
+            <ul>
+              <li><a href="#">Sewa Harian</a></li>
+              <li><a href="#">Sewa Mingguan</a></li>
+              <li><a href="#">Paket Produksi</a></li>
+              <li><a href="#">Konsultasi Gratis</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <strong>Legal</strong>
+            <ul>
+              <li><a href="#">Syarat & Ketentuan</a></li>
+              <li><a href="#">Kebijakan Privasi</a></li>
+              <li><a href="#">Kebijakan Pengembalian</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 LensX Studio. All rights reserved. | Dibuat dengan ❤ untuk para photographer Indonesia.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top: dibuat CSS-only menggunakan anchor link #home -->
+  <a href="#home" class="back-to-top" aria-label="Kembali ke atas">↑</a>
+
+</body>
+</html>
