@@ -1,0 +1,32 @@
+ngeclone dan push ke github sendiri
+
+cd C:\laragon\www
+git clone [repo]
+cd project-uas
+git status
+git remote -v
+git remote remove origin
+git remote add origin [repo]
+git remote -v
+git checkout -b dev-larasati
+git branch
+git push -u origin dev-larasati
+
+-------------------------------------
+
+kalo ngerjain
+
+git branch
+git status
+git add.
+git commit -m "Mengerjakan fitur pekerjaan"
+git push origin dev-larasati
+
+-------------------------------------
+
+kalo dah selesai semua
+
+git checkout main
+git pull origin main
+git merge dev-larasati
+git push origin main
